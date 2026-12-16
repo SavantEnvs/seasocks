@@ -1,0 +1,6 @@
+GET /_stats.html HTTP/1.1
+Host: x
+If-Modified-Since: Sat, 29 Oct 1994 19:43:31 GMT
+
+GET /nope HTTP/1.1
+
